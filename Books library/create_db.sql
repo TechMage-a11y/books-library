@@ -1,0 +1,7 @@
+﻿CREATE TABLE IF NOT EXISTS Books (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    Title TEXT NOT NULL,
+    Author TEXT,
+    Year INTEGER,
+    Price REAL
+);
