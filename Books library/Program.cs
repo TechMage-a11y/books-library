@@ -13,12 +13,12 @@ namespace Books_library
             while (isRunning)
             {
                 Console.WriteLine("Меню");
-                Console.WriteLine("1) Добавить книгу");
-                Console.WriteLine("2) Показать все книги");
-                Console.WriteLine("3) Найти книги по автору");
-                Console.WriteLine("4) Изменить цену книги");
-                Console.WriteLine("5) Удалить книгу");
-                Console.WriteLine("0) Выход");
+                Console.WriteLine("1. Добавить книгу");
+                Console.WriteLine("2. Показать все книги");
+                Console.WriteLine("3. Найти книги по автору");
+                Console.WriteLine("4. Изменить цену книги");
+                Console.WriteLine("5. Удалить книгу");
+                Console.WriteLine("0. Выход");
                 Console.Write("Выберите действие: ");
 
                 string choice = Console.ReadLine() ?? "";
